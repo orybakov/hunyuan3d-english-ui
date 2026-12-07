@@ -784,6 +784,7 @@ window.__HYRU_DICT = {
 "自发光强度": "Emissive Intensity",
 "透明度": "Opacity",
 "排队中...": "In queue...",
+"即将开始": "Starting soon",
 "即将完成": "Almost done",
 "图层": "Layers",
 "属性": "Properties",
@@ -2042,6 +2043,14 @@ window.__HYRU_DICT = {
 [
 "已选{{count}}",
 "{{count}} Selected"
+],
+[
+"排队中 · 前面还有 {{num}} 个任务",
+"In queue · {{num}} ahead"
+],
+[
+"前面 {{num}} 个",
+"{{num}} ahead"
 ],
 [
 "预计剩余{{time}}",
