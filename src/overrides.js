@@ -359,14 +359,15 @@ window.__HYRU_OVERRIDES = {
 "homeV2.showCase.pipeline.texture": "Texture Generation",
 "homeV2.showCase.pipeline.animation": "Animation Generation",
 "homeV2.showCase.tag.home": "Home & Furniture",
-"login.welcome": "Welcome to "
+"login.welcome": "Welcome to ",
+"common.generationFrequency": "Free Generations Today"
 },
 "studio": {
 "common.copySuccess": "Copied",
 "common.pleaseInput": "Please Enter",
 "common.iGotIt": "Got It",
 "common.tryIt": "Try It",
-"common.remainingGenerations": "Generations Left Today: {{count}}",
+"common.remainingGenerations": "Free Generations Today: {{count}}",
 "common.quotaExhausted": "You’ve used all your generations for today. Visit <cloud>Tencent Cloud</cloud> to continue trying the 3D Model API.",
 "common.unknownErrorDesc": "An unknown error occurred. Please try again.",
 "common.errorTime": "Time",
